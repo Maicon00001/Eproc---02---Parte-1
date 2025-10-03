@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Eproc - Resolução TJ-SP nº 963/2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilo para a transição suave da exibição da justificativa */
+        .justification {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-blue-800">Quiz Comentado: Eproc</h1>
+            <p class="text-md text-gray-600 mt-2">Baseado na Resolução TJ-SP nº 963/2025</p>
+        </header>
+
+        <main id="quiz-container">
+            <!-- As perguntas do quiz serão inseridas aqui pelo JavaScript -->
+        </main>
+    </div>
+
+    <script>
+        const quizData = [
+            // Seção 1: Princípios e Estrutura de Governança (Artigos 1º ao 8º)
+            {
+                id: 1,
+                question: "Durante uma reunião de planejamento para a evolução do sistema eproc no TJ-SP, um grupo de desenvolvedores propõe a criação de um módulo de peticionamento totalmente customizado para as Varas da Fazenda Pública da Capital, com funcionalidades que divergem significativamente do padrão utilizado por outros tribunais que operam com o eproc. A proposta é rejeitada pela gestão. A rejeição desta proposta está em conformidade com qual princípio fundamental do sistema eproc?",
+                options: {
+                    A: "Instrumentalidade e autonomia, pois a proposta limitaria a flexibilidade dos usuários.",
+                    B: "Desenvolvimento colaborativo, pois a solução não atende às necessidades da Justiça Federal.",
+                    C: "Automação e simplificação, pois a customização criaria rotinas que não agregam valor.",
+                    D: "Pragmatismo e efetividade, pois a proposta foca em um caso excepcional em vez de uma solução de impacto amplo.",
+                    E: "Aderência à versão nacional, pois o sistema deve ser mantido em conformidade com o módulo base para prevenir fragmentações."
+                },
+                answer: "E",
+                justification: "O Art. 2º, inciso I, estabelece o princípio da \"aderência à versão nacional\", determinando que o sistema será mantido em conformidade com a versão nacional, preservando o módulo base e prevenindo fragmentações. A proposta de criar um módulo totalmente customizado e divergente do padrão nacional viola diretamente este princípio, que visa garantir estabilidade, segurança e interoperabilidade.",
+                page: 2,
+                article: "Art. 2º, I",
+                articleText: "Art. 2º - A governança e a utilização do sistema eproc observarão as seguintes diretrizes e princípios: I - aderência à versão nacional: o sistema será mantido em conformidade com a versão nacional, preservando o módulo base e prevenindo fragmentações, a fim de garantir maior estabilidade, segurança e interoperabilidade;"
+            },
+            {
+                id: 2,
+                question: "Um magistrado de uma comarca do interior, ao utilizar o sistema eproc, solicita ao Comitê Gestor (CGe) o desenvolvimento de uma funcionalidade extremamente específica, que atenderia apenas a uma particularidade de sua unidade judiciária, relacionada a um tipo raro de processo local. O CGe nega o pedido, argumentando que os recursos de desenvolvimento devem ser alocados para melhorias que beneficiem o maior número de usuários e processos. Qual princípio do sistema eproc fundamenta a decisão do CGe?",
+                options: {
+                    A: "Automação e simplificação.",
+                    B: "Pragmatismo e efetividade.",
+                    C: "Desenvolvimento colaborativo.",
+                    D: "Aderência à versão nacional.",
+                    E: "Instrumentalidade e autonomia."
+                },
+                answer: "B",
+                justification: "O princípio do \"pragmatismo e efetividade\", descrito no Art. 2º, inciso IV, orienta que as definições de regras e evoluções do sistema devem seguir a lógica do impacto amplo, priorizando soluções aplicáveis à maioria dos casos, sem foco em casos excepcionais ou preferências individuais. A decisão do CGe de negar uma funcionalidade de uso restrito para priorizar melhorias de maior alcance está perfeitamente alinhada com este princípio.",
+                page: 2,
+                article: "Art. 2º, IV",
+                articleText: "Art. 2º - ... IV - pragmatismo e efetividade: as definições de regras e evoluções do sistema devem seguir a lógica do impacto amplo, com foco na solução aplicável à maioria dos casos, sem tratamento de casos excepcionais ou preferências individuais;"
+            },
+            {
+                id: 3,
+                question: "A responsabilidade pelo fomento e zelo na manutenção das diretrizes e princípios do sistema eproc, como a automação, a simplificação e o desenvolvimento colaborativo, é atribuída pela Resolução nº 963/2025 a um grupo específico. Conforme o texto da norma, a quem compete essa responsabilidade?",
+                options: {
+                    A: "Exclusivamente ao Comitê Gestor do eproc (CGe).",
+                    B: "Apenas aos usuários internos com perfil de gestor do sistema.",
+                    C: "Ao Núcleo de Gestão Técnica (NGT) e ao Núcleo de Gestão Negocial (NGN), de forma conjunta.",
+                    D: "A todos os usuários do sistema eproc, sejam eles internos ou externos.",
+                    E: "Somente aos magistrados e servidores do Tribunal de Justiça."
+                },
+                answer: "D",
+                justification: "O parágrafo único do Art. 2º é explícito ao afirmar que \"O fomento e o zelo pela manutenção das diretrizes definidas neste artigo são de responsabilidade de TODOS os usuários do sistema eproc\". Isso significa que a responsabilidade é compartilhada entre todos que interagem com o sistema, incluindo magistrados, servidores, advogados, procuradores, etc.",
+                page: 2,
+                article: "Art. 2º, Parágrafo único",
+                articleText: "Art. 2º - ... Parágrafo único. O fomento e o zelo pela manutenção das diretrizes definidas neste artigo são de responsabilidade de todos os usuários do sistema eproc."
+            },
+            {
+                id: 4,
+                question: "A governança do sistema eproc no TJ-SP tem objetivos claros definidos na Resolução nº 963/2025. Dentre as opções abaixo, qual NÃO corresponde a um dos objetivos da governança do sistema?",
+                options: {
+                    A: "Manter o funcionamento do sistema eproc de acordo com suas características, diretrizes e princípios próprios.",
+                    B: "Zelar pelo caráter colaborativo de gestão e evolução do sistema.",
+                    C: "Adotar as estratégias necessárias para a sustentação e o desenvolvimento do sistema.",
+                    D: "Regulamentar a migração de todos os processos do sistema legado para o eproc em um prazo máximo de dois anos.",
+                    E: "Assegurar que as decisões sobre o sistema sigam os princípios de pragmatismo e aderência à versão nacional."
+                },
+                answer: "D",
+                justification: "O Art. 3º elenca os três objetivos da governança: I - Manter o funcionamento do sistema; II - Zelar pelo caráter colaborativo; e III - Adotar estratégias para sustentação e desenvolvimento. A opção D apresenta uma meta específica de migração com prazo, o que não é um objetivo geral da governança listado no Art. 3º. Embora a migração seja tratada na resolução (Art. 9º e 12), ela é um processo operacional, e não um dos objetivos finalísticos da estrutura de governança.",
+                page: 3,
+                article: "Art. 3º",
+                articleText: "Art. 3º - A governança do sistema eproc tem por objetivos: I - Manter o funcionamento do sistema eproc, de acordo com as suas características, diretrizes e princípios próprios; II - Zelar pelo caráter colaborativo de gestão e evolução do sistema; III - Adotar as estratégias necessárias para a sustentação e o desenvolvimento do sistema."
+            },
+            {
+                id: 5,
+                question: "A estrutura de governança do sistema eproc é composta por três órgãos principais. Suponha que surja uma demanda complexa para integrar o eproc com um novo sistema de mandados da Polícia Civil. A análise dessa demanda exigirá pareceres sobre os fluxos de trabalho dos escreventes (ótica negocial) e sobre a viabilidade de programação e infraestrutura (ótica tecnológica), antes de uma decisão final. Quais órgãos, respectivamente, seriam responsáveis por subsidiar a decisão com as óticas negocial e tecnológica?",
+                options: {
+                    A: "Comitê Gestor do eproc (CGe) e Núcleo de Gestão Técnica (NGT).",
+                    B: "Núcleo de Gestão Negocial (NGN) e Núcleo de Gestão Técnica (NGT).",
+                    C: "Núcleo de Gestão Técnica (NGT) e Comitê Gestor do eproc (CGe).",
+                    D: "Comitê Interinstitucional e Núcleo de Gestão Negocial (NGN).",
+                    E: "Núcleo de Gestão Negocial (NGN) e Comitê Gestor do eproc (CGe)."
+                },
+                answer: "B",
+                justification: "Conforme o Art. 6º, incumbe ao Núcleo de Gestão Negocial (NGN) subsidiar o CGe pela \"ótica negocial\". O Art. 7º, por sua vez, atribui ao Núcleo de Gestão Técnica (NGT) a responsabilidade de subsidiar o CGe pela \"ótica tecnológica\". Portanto, o NGN analisaria os fluxos de trabalho e o NGT, a viabilidade técnica da integração.",
+                page: 3,
+                article: "Art. 6º e Art. 7º",
+                articleText: "Art. 6º - O Núcleo de Gestão Negocial (NGN) subsidiará as decisões do CGe pela ótica negocial. Art. 7º - O Núcleo de Gestão Técnica (NGT) subsidiará as decisões do CGe pela ótica tecnológica."
+            },
+            // Seção 2: Implantação do Sistema e Regras de Transição (Artigos 9º ao 14º)
+            {
+                id: 6,
+                question: "O Comitê Gestor do eproc (CGe) é o órgão central da estrutura de governança do sistema. De acordo com a Resolução nº 963/2025, qual é a principal função do CGe e qual ato normativo regula sua composição, atribuições e funcionamento?",
+                options: {
+                    A: "Subsidiar as decisões pela ótica negocial; regulado por Ato Próprio da Presidência.",
+                    B: "Atuar como interlocutor das demandas locais a serem incorporadas à versão nacional; regulado por Provimento do Conselho Superior da Magistratura.",
+                    C: "Subsidiar as decisões pela ótica tecnológica; regulado por Ato Próprio da Presidência.",
+                    D: "Realizar a interlocução com entidades externas; regulado por Ato Conjunto da Presidência e Corregedoria.",
+                    E: "Coordenar a migração dos processos do sistema legado; regulado por Portaria da Corregedoria."
+                },
+                answer: "B",
+                justification: "O Art. 5º define o CGe como o \"órgão coordenador da governança\" e estabelece que ele \"atuará como interlocutor das demandas locais a serem incorporadas à versão nacional\". O parágrafo 2º do mesmo artigo especifica que sua composição, atribuições e funcionamento \"serão regulados por Provimento do Conselho Superior da Magistratura\".",
+                page: 3,
+                article: "Art. 5º",
+                articleText: "Art. 5º - O Comitê Gestor do eproc (CGe), órgão coordenador da governança do sistema eproc, atuará como interlocutor das demandas locais a serem incorporadas à versão nacional. § 2º A composição, as atribuições e o funcionamento do CGe serão regulados por Provimento do Conselho Superior da Magistratura."
+            },
+            {
+                id: 7,
+                question: "A composição mínima dos órgãos de governança do eproc é detalhada na Resolução. Considere a seguinte lista de membros: (I) 1 Juiz assessor da Presidência, (II) 1 representante da Secretaria de Primeira Instância, (III) 2 servidores da Secretaria de Tecnologia de Informações. A quais órgãos de governança esses membros pertencem, respectively?",
+                options: {
+                    A: "CGe, NGT, NGN.",
+                    B: "NGN, CGe, NGT.",
+                    C: "CGe, NGN, NGT.",
+                    D: "NGT, NGN, CGe.",
+                    E: "NGN, NGT, CGe."
+                },
+                answer: "C",
+                justification: "A composição mínima de cada órgão é: CGe (Art. 5º, § 1º) - inclui, no mínimo, 1 Juiz assessor da Presidência; NGN (Art. 6º, § 1º) - inclui, no mínimo, 1 representante da Secretaria de Primeira Instância; NGT (Art. 7º, § 1º) - inclui, no mínimo, 2 servidores da Secretaria de Tecnologia de Informações. Portanto, a correspondência correta é CGe, NGN e NGT.",
+                page: 3,
+                article: "Art. 5º, § 1º; Art. 6º, § 1º; Art. 7º, § 1º",
+                articleText: "Art. 5º, § 1º - O CGe será integrado por, no mínimo, 1 (um) Juiz assessor da Presidência... Art. 6º, § 1º - O NGN será integrado por, no mínimo... 1 (um) representante da Secretaria de Primeira Instância... Art. 7º, § 1º - O NGT será integrado por, no mínimo, 2 (dois) servidores da Secretaria de Tecnologia de Informações..."
+            },
+            {
+                id: 8,
+                question: "A regulamentação da composição, atribuições e funcionamento dos órgãos de governança do eproc varia conforme a hierarquia e a natureza de cada um. O Núcleo de Gestão Negocial (NGN) e o Núcleo de Gestão Técnica (NGT) têm seu funcionamento regulado pela mesma autoridade e tipo de ato. Qual é essa autoridade e qual o tipo de ato?",
+                options: {
+                    A: "Pelo Conselho Superior da Magistratura, por meio de Provimento.",
+                    B: "Pela Corregedoria Geral da Justiça, por meio de Portaria.",
+                    C: "Pela Presidência, por meio de Ato Próprio.",
+                    D: "Pela Vice-Presidência, por meio de Comunicado.",
+                    E: "Pela Presidência e pela Corregedoria, por meio de Ato Conjunto."
+                },
+                answer: "C",
+                justification: "Tanto o Art. 6º, § 2º (referente ao NGN) quanto o Art. 7º, § 2º (referente ao NGT) estabelecem que a composição, as atribuições e o funcionamento de ambos os núcleos \"serão regulados pela Presidência em ato próprio\" ou \"por meio de ato próprio\". Isso os diferencia do CGe, que é regulado por Provimento do Conselho Superior da Magistratura (Art. 5º, § 2º).",
+                page: 3,
+                article: "Art. 6º, § 2º e Art. 7º, § 2º",
+                articleText: "Art. 6º, § 2º - A composição, as atribuições e o funcionamento do NGN serão regulados pela Presidência em ato próprio. Art. 7º, § 2º - A composição, as atribuições e o funcionamento do NGT serão regulados pela Presidência, por meio de ato próprio."
+            },
+            {
+                id: 9,
+                question: "A Ordem dos Advogados do Brasil, Seccional São Paulo (OAB/SP), deseja apresentar uma proposta de melhoria na interface de peticionamento do eproc para facilitar o trabalho da advocacia. De acordo com a Resolução nº 963/2025, qual é o canal exclusivo pelo qual a OAB/SP, como entidade externa, deve apresentar essa demanda?",
+                options: {
+                    A: "Diretamente ao Comitê Gestor do eproc (CGe).",
+                    B: "Por meio de petição dirigida à Presidência do Tribunal de Justiça.",
+                    C: "Exclusivamente por meio do Comitê Interinstitucional.",
+                    D: "Ao Núcleo de Gestão Negocial (NGN), por ser uma demanda de ótica negocial.",
+                    E: "A qualquer um dos órgãos de governança, que encaminhará internamente."
+                },
+                answer: "C",
+                justification: "O parágrafo único do Art. 8º é categórico ao dispor que \"Os usuários externos poderão apresentar demandas relacionadas ao sistema eproc exclusivamente por meio do Comitê Interinstitucional\". Este comitê, criado pela Presidência, atua como o canal oficial e o primeiro filtro para demandas de entidades externas como a OAB/SP.",
+                page: 4,
+                article: "Art. 8º, Parágrafo único",
+                articleText: "Art. 8º - ... Parágrafo único. Os usuários externos poderão apresentar demandas relacionadas ao sistema eproc exclusivamente por meio do Comitê Interinstitucional, a ser criado por ato da Presidência, que exercerá o primeiro filtro de pertinência e relevância."
+            },
+            {
+                id: 10,
+                question: "O Comitê Interinstitucional, ao receber uma demanda de uma associação de peritos judiciais para uma nova funcionalidade no eproc, tem uma função primordial antes de encaminhar a proposta aos órgãos de governança internos. Qual é essa função?",
+                options: {
+                    A: "Implementar a funcionalidade em um ambiente de testes.",
+                    B: "Exercer o primeiro filtro de pertinência e relevância da demanda.",
+                    C: "Subsidiar o CGe com informações da ótica tecnológica.",
+                    D: "Publicar a demanda em Diário Oficial para conhecimento de todos.",
+                    E: "Obter a aprovação prévia do Conselho Superior da Magistratura."
+                },
+                answer: "B",
+                justification: "O final do parágrafo único do Art. 8º estabelece que o Comitê Interinstitucional \"exercerá o primeiro filtro de pertinência e relevância\" das demandas apresentadas por usuários externos. Isso significa que o comitê avalia se a proposta é viável, relevante e alinhada aos objetivos do sistema antes de levá-la adiante na estrutura de governança.",
+                page: 4,
+                article: "Art. 8º, Parágrafo único",
+                articleText: "Art. 8º - ... Parágrafo único. Os usuários externos poderão apresentar demandas relacionadas ao sistema eproc exclusivamente por meio do Comitê Interinstitucional, a ser criado por ato da Presidência, que exercerá o primeiro filtro de pertinência e relevância."
+            },
+            {
+                id: 11,
+                question: "Em 1º de julho de 2025, o TJ-SP implanta o sistema eproc para a competência de \"Juizado Especial Cível\" na Comarca de Campinas. A partir dessa data, um advogado precisa ajuizar uma nova ação de cobrança, de competência do Juizado Especial Cível, nessa comarca. Qual procedimento ele deve seguir?",
+                options: {
+                    A: "Ele pode escolher ajuizar a ação tanto pelo sistema legado quanto pelo eproc.",
+                    B: "Ele deve ajuizar a ação exclusivamente por meio do sistema eproc.",
+                    C: "Ele deve ajuizar a ação pelo sistema legado, pois os processos antigos ainda tramitam nele.",
+                    D: "Ele deve protocolar a petição inicial fisicamente, para distribuição manual.",
+                    E: "Ele deve aguardar a publicação de um ato da Presidência autorizando o novo ajuizamento."
+                },
+                answer: "B",
+                justification: "O Art. 10 estabelece que, uma vez implantado o eproc em determinada competência de uma unidade, \"o ajuizamento de novos processos nessa competência será admitido exclusivamente por meio do eproc\". Portanto, a partir de 1º de julho de 2025, qualquer nova ação de Juizado Especial Cível em Campinas deve, obrigatoriamente, ser iniciada no eproc.",
+                page: 4,
+                article: "Art. 10",
+                articleText: "Art. 10 - Uma vez implantado o sistema eproc em determinada competência de uma unidade judicial, o ajuizamento de novos processos nessa competência será admitido exclusivamente por meio do eproc."
+            },
+            {
+                id: 12,
+                question: "Um processo foi iniciado e tramita integralmente no sistema eproc. A parte ré, em 15 de agosto de 2025, precisa protocolar uma petição intermediária de contestação. O advogado da parte ré tenta protocolar a petição através do portal do sistema legado (SAJ), mas o sistema não permite a vinculação ao processo. Qual a razão para essa impossibilidade?",
+                options: {
+                    A: "O sistema legado está com indisponibilidade técnica no dia 15 de agosto de 2025.",
+                    B: "Processos em tramitação no eproc somente admitem o protocolo de petições por meio do próprio sistema eproc.",
+                    C: "O advogado precisa de um credenciamento especial da Presidência para protocolar no sistema legado.",
+                    D: "A contestação só pode ser apresentada em audiência, e não por petição intermediária.",
+                    E: "Houve um erro na identificação do sistema, que é de responsabilidade exclusiva do Tribunal."
+                },
+                answer: "B",
+                justification: "O § 1º do Art. 10 é claro ao afirmar que \"Os processos em tramitação no sistema eproc somente admitirão o protocolo de petições intermediárias, incidentes e recursos por meio do próprio sistema\". A tentativa de usar o sistema legado para peticionar em um processo que já pertence ao eproc é, portanto, vedada pela norma.",
+                page: 4,
+                article: "Art. 10, § 1º",
+                articleText: "Art. 10 - ... § 1º Os processos em tramitação no sistema eproc somente admitirão o protocolo de petições intermediárias, incidentes e recursos por meio do próprio sistema."
+            },
+            {
+                id: 13,
+                question: "Em 10 de setembro de 2025, transita em julgado uma sentença de mérito em um processo que tramitou integralmente no sistema eproc na 1ª Vara Cível de Santos. O credor, João, precisa iniciar a fase de cumprimento definitivo de sentença. Como ele deve proceder?",
+                options: {
+                    A: "Protocolar uma petição intermediária nos mesmos autos do processo de conhecimento.",
+                    B: "Iniciar o cumprimento de sentença no sistema legado, pois é um procedimento dependente.",
+                    C: "Iniciar o cumprimento por petição inicial autônoma no eproc, com a classe \"Cumprimento de Sentença\", que será vinculada ao processo principal.",
+                    D: "Aguardar a intimação do cartório para iniciar o cumprimento de ofício.",
+                    E: "Protocolar a petição fisicamente na 1ª Vara Cível de Santos para conversão em processo eletrônico."
+                },
+                answer: "C",
+                justification: "O § 2º do Art. 10 determina que \"O cumprimento definitivo de sentença no sistema eproc será iniciado por petição inicial autônoma, observada a classe processual 'Cumprimento de Sentença', que será vinculado ao principal, quando tramitar na mesma unidade\". Este procedimento difere do sistema legado e é uma particularidade importante do fluxo de trabalho no eproc.",
+                page: 4,
+                article: "Art. 10, § 2º",
+                articleText: "Art. 10 - ... § 2º O cumprimento definitivo de sentença no sistema eproc será iniciado por petição inicial autônoma, observada a classe processual “Cumprimento de Sentença”, que será vinculado ao principal, quando tramitar na mesma unidade."
+            },
+            {
+                id: 14,
+                question: "Um processo foi ajuizado em 2023, antes da implantação do eproc na comarca, e continua tramitando no sistema legado (SAJ). Em agosto de 2025, após a implantação do eproc para novos processos, uma das partes precisa interpor um recurso de apelação. Onde e como este recurso deve ser protocolado?",
+                options: {
+                    A: "No sistema eproc, pois todos os novos atos processuais devem ser praticados no novo sistema.",
+                    B: "No próprio sistema legado (SAJ), pois o processo principal tramita nele, salvo disposição em contrário da Presidência.",
+                    C: "Fisicamente, no protocolo do Tribunal, para posterior digitalização e inserção no sistema eproc.",
+                    D: "O advogado pode escolher entre o sistema legado e o eproc, conforme sua conveniência.",
+                    E: "No sistema eproc, mas como um novo processo, fazendo referência ao número do processo legado."
+                },
+                answer: "B",
+                justification: "O Art. 11 estabelece que os processos ajuizados antes da implantação do eproc continuarão no sistema legado até seu encerramento. O § 1º complementa, afirmando que esses processos \"somente admitirão o protocolo de petições intermediárias, incidentes e recursos pelo próprio sistema [legado]\", a menos que haja regulamentação em contrário. Portanto, o recurso de apelação deve ser interposto no SAJ.",
+                page: 5,
+                article: "Art. 11 e Art. 11, § 1º",
+                articleText: "Art. 11 - Os processos ajuizados antes da implantação do sistema eproc continuarão no sistema legado até seu encerramento. § 1º Os processos de que trata o caput deste artigo somente admitirão o protocolo de petições intermediárias, incidentes e recursos pelo próprio sistema, salvo regulamentação em contrário expedida pela Presidência."
+            },
+            {
+                id: 15,
+                question: "Uma sentença foi proferida em um processo que tramitou no sistema legado (SAJ) e transitou em julgado em outubro de 2025. A funcionalidade para cumprimento de sentença oriunda do sistema legado ainda não foi disponibilizada no eproc. O credor precisa iniciar a execução. O que ele deve fazer?",
+                options: {
+                    A: "Iniciar o cumprimento de sentença no eproc por meio de petição inicial autônoma.",
+                    B: "Aguardar indefinidamente até que a funcionalidade seja disponibilizada no eproc.",
+                    C: "Iniciar o cumprimento de sentença no próprio sistema legado (SAJ).",
+                    D: "Protocolar o pedido fisicamente, pois há um conflito entre os sistemas.",
+                    E: "Ajuizar uma nova ação de execução de título judicial no eproc."
+                },
+                answer: "C",
+                justification: "O § 2º do Art. 11 é específico para essa situação: \"O cumprimento definitivo de sentença oriundo de processo que tramitou no sistema legado deverá ser iniciado nesse mesmo sistema, até que seja disponibilizada, no eproc, a funcionalidade específica para essa finalidade\". Assim, o procedimento correto é utilizar o sistema legado.",
+                page: 5,
+                article: "Art. 11, § 2º",
+                articleText: "Art. 11 - ... § 2º O cumprimento definitivo de sentença oriundo de processo que tramitou no sistema legado deverá ser iniciado nesse mesmo sistema, até que seja disponibilizada, no eproc, a funcionalidade específica para essa finalidade."
+            },
+            {
+                id: 16,
+                question: "O Tribunal de Justiça decide que um lote de 5.000 processos de execução fiscal, atualmente em tramitação no sistema legado, será transferido para o sistema eproc para otimizar a gestão. A Resolução nº 963/2025 prevê essa possibilidade. Os procedimentos e regramentos para essa transferência em massa serão estabelecidos por qual tipo de ato normativo?",
+                options: {
+                    A: "Ato Próprio da Presidência.",
+                    B: "Provimento do Conselho Superior da Magistratura.",
+                    C: "Ato Conjunto da Presidência e da Corregedoria.",
+                    D: "Portaria da Secretaria de Primeira Instância.",
+                    E: "Decisão do Comitê Gestor do eproc (CGe)."
+                },
+                answer: "C",
+                justification: "O Art. 12 trata especificamente da migração de processos do sistema legado para o eproc, estabelecendo que ela \"observará os procedimentos e regramentos estabelecidos em ato conjunto da Presidência e da Corregedoria\".",
+                page: 5,
+                article: "Art. 12",
+                articleText: "Art. 12 - A migração de processos do sistema legado para o sistema eproc observará os procedimentos e regramentos estabelecidos em ato conjunto da Presidência e da Corregedoria."
+            },
+            {
+                id: 17,
+                question: "Um juiz de uma Vara Cível do TJ-SP, que já utiliza o eproc, declara-se incompetente para julgar um processo e determina a remessa dos autos para um juízo de outro estado da federação, que não possui um sistema de processo eletrônico compatível com o eproc. Como essa remessa será regulamentada?",
+                options: {
+                    A: "A critério do juiz que declarou a incompetência.",
+                    B: "Por Ato Próprio da Presidência.",
+                    C: "Por Ato Conjunto da Presidência e da Corregedoria.",
+                    D: "Conforme os manuais do sistema eproc.",
+                    E: "A remessa é vedada, devendo o processo ser extinto."
+                },
+                answer: "B",
+                justification: "O Art. 13 prevê essa situação específica, determinando que \"Ato próprio da Presidência regulamentará a remessa de autos entre unidades judiciais, nos casos de incompetência, em que os autos devam ser remetidos a outro juízo ou instância que não disponha de sistema compatível\".",
+                page: 5,
+                article: "Art. 13",
+                articleText: "Art. 13 - Ato próprio da Presidência regulamentará a remessa de autos entre unidades judiciais, nos casos de incompetência, em que os autos devam ser remetidos a outro juízo ou instância que não disponha de sistema compatível."
+            },
+            {
+                id: 18,
+                question: "Em 20 de novembro de 2025, um advogado, por engano, protocola uma petição intermediária referente a um processo que tramita no sistema legado (SAJ) dentro do sistema eproc. O prazo para a prática desse ato se encerrava naquele dia. Qual é a consequência jurídica desse erro?",
+                options: {
+                    A: "O ato é considerado válido, e o cartório judicial tem o dever de transferir a petição para o sistema correto.",
+                    B: "O ato não produz os respectivos efeitos jurídicos, e a parte pode ser considerada intempestiva.",
+                    C: "O advogado será multado por uso inadequado do sistema, mas o ato será considerado tempestivo.",
+                    D: "O sistema eproc automaticamente redirecionará a petição para o sistema legado.",
+                    E: "O juiz decidirá sobre a validade do ato, considerando a boa-fé do peticionante."
+                },
+                answer: "B",
+                justification: "O Art. 14 é um dos mais rigorosos da Resolução. Ele estabelece que a identificação do sistema processual correto e a prática do ato competem \"exclusivamente ao peticionante, sob pena de não produção dos respectivos efeitos jurídicos\". Portanto, o erro do advogado faz com que o ato seja juridicamente inexistente para fins de cumprimento de prazo.",
+                page: 5,
+                article: "Art. 14",
+                articleText: "Art. 14 - A identificação do sistema processual correto e a prática do respectivo ato processual competem exclusivamente ao peticionante, sob pena de não produção dos respectivos efeitos jurídicos."
+            },
+            {
+                id: 19,
+                question: "A implantação do sistema eproc no TJ-SP, conforme a Resolução nº 963/2025, seguirá um modelo específico. Qual das alternativas descreve corretamente esse modelo?",
+                options: {
+                    A: "Será realizada de forma imediata e simultânea em todas as unidades judiciárias do estado.",
+                    B: "Será realizada de forma gradativa, por competências, em unidades previamente definidas, conforme cronograma da Presidência.",
+                    C: "Será opcional para cada unidade judiciária, que poderá aderir ao novo sistema conforme sua conveniência.",
+                    D: "Será iniciada pelas unidades de Segundo Grau e, posteriormente, estendida para a Primeira Instância.",
+                    E: "Será realizada apenas para os novos processos, sem previsão de migração dos processos do sistema legado."
+                },
+                answer: "B",
+                justification: "O Art. 9º detalha o método de implantação, afirmando que \"será realizada de forma gradativa, por competências, em unidades judiciárias previamente definidas, conforme cronograma divulgado pela Presidência\". As outras alternativas contradizem essa disposição.",
+                page: 4,
+                article: "Art. 9º",
+                articleText: "Art. 9º - A implantação do sistema eproc no Tribunal de Justiça do Estado de São Paulo será realizada de forma gradativa, por competências, em unidades judiciárias previamente definidas, conforme cronograma divulgado pela Presidência."
+            },
+            {
+                id: 20,
+                question: "Após a implantação do eproc em uma determinada comarca, um advogado precisa protocolar um recurso de apelação em um processo que já tramitava no sistema eproc. Ele alega que seu escritório está adaptado apenas ao sistema legado e solicita ao juiz autorização para protocolar o recurso nesse sistema antigo. O pedido do advogado deve ser:",
+                options: {
+                    A: "Deferido, em nome do princípio do acesso à justiça.",
+                    B: "Indeferido, pois processos no eproc só admitem peticionamento no próprio eproc.",
+                    C: "Encaminhado ao CGe para decisão, por ser um caso excepcional.",
+                    D: "Deferido, mas o advogado deverá arcar com os custos da digitalização.",
+                    E: "Convertido em diligência para que o cartório efetue o protocolo em nome do advogado."
+                },
+                answer: "B",
+                justification: "A situação é regida pelo Art. 10, § 1º, que veda o peticionamento em sistema diverso para processos que já tramitam no eproc. A adaptação do escritório do advogado não é uma justificativa legal para descumprir a norma, que é cogente. O pedido deve ser indeferido de plano.",
+                page: 4,
+                article: "Art. 10, § 1º",
+                articleText: "Art. 10 - ... § 1º Os processos em tramitação no sistema eproc somente admitirão o protocolo de petições intermediárias, incidentes e recursos por meio do próprio sistema."
+            },
+             // Seção 3: Usuários do Sistema: Classificação, Credenciamento e Deveres (Artigos 15º ao 18º)
+            {
+                id: 21,
+                question: "A Resolução nº 963/2025 classifica os usuários do sistema eproc em duas categorias: internos e externos. Qual das seguintes listas contém apenas usuários classificados como EXTERNOS?",
+                options: {
+                    A: "Magistrados, servidores e advogados.",
+                    B: "Advogados, procuradores, peritos e estagiários.",
+                    C: "Partes, defensores públicos, membros do Ministério Público e leiloeiros.",
+                    D: "Servidores cedidos por outros órgãos, voluntários e policiais.",
+                    E: "Juízes, promotores de justiça e defensores públicos."
+                },
+                answer: "C",
+                justification: "O Art. 15, inciso II, define como usuários externos: \"partes, advogados, procuradores, defensores públicos, membros do Ministério Público, policiais, peritos, tradutores, intérpretes, leiloeiros, administradores de recuperação judicial/falência e outros interessados\". A alternativa C é a única que contém exclusivamente usuários dessa lista. As outras alternativas misturam usuários internos (magistrados, servidores, estagiários, voluntários) com externos.",
+                page: 5,
+                article: "Art. 15, II",
+                articleText: "Art. 15 - ... II - usuários externos: partes, advogados, procuradores, defensores públicos, membros do Ministério Público, policiais, peritos, tradutores, intérpretes, leiloeiros, administradores de recuperação judicial/falência e outros interessados que, de qualquer forma, participem do processo judicial."
+            },
+            {
+                id: 22,
+                question: "Carlos foi nomeado para o cargo de Escrevente Técnico Judiciário e iniciará suas atividades em uma unidade que utiliza o eproc. Ele não terá, inicialmente, um perfil de gestor do sistema. Quem será o responsável por efetuar o credenciamento de Carlos no sistema eproc?",
+                options: {
+                    A: "A Secretaria de Governança de Sistemas (SGS).",
+                    B: "O Juiz Corregedor da comarca.",
+                    C: "A chefia da unidade que possua perfil de gestor do sistema.",
+                    D: "O próprio Carlos, por meio de um portal de autocadastro.",
+                    E: "A Secretaria de Gestão de Pessoas, no ato da posse."
+                },
+                answer: "C",
+                justification: "O Art. 16 estabelece as responsabilidades pelo credenciamento de usuários internos. Enquanto a SGS credencia os servidores com perfil de gestor (inciso I), o inciso II determina que o credenciamento \"dos demais usuários internos\" será efetuado \"pela chefia que possua perfil de gestor do sistema\".",
+                page: 5,
+                article: "Art. 16, II",
+                articleText: "Art. 16 - O credenciamento dos usuários internos será efetuado: ... II - pela chefia que possua perfil de gestor do sistema, para os demais usuários internos."
+            },
+            {
+                id: 23,
+                question: "Ana, chefe de cartório com perfil de gestora do sistema eproc, foi comunicada às 14:00 de uma segunda-feira que o estagiário Pedro encerrou seu vínculo com a unidade naquela data. Conforme a Resolução nº 963/2025, qual é o prazo máximo para Ana interromper o acesso de Pedro ao sistema, e qual a consequência caso ela não cumpra esse prazo?",
+                options: {
+                    A: "Até as 14:00 da terça-feira, sob pena de responsabilidade.",
+                    B: "Até o final do expediente da segunda-feira, sob pena de advertência verbal.",
+                    C: "Até 72 horas após a comunicação, sem previsão de sanção.",
+                    D: "Imediatamente, sob pena de suspensão.",
+                    E: "O prazo não é definido, mas recomenda-se celeridade."
+                },
+                answer: "A",
+                justification: "O § 1º do Art. 16 impõe ao usuário com perfil de gestor o dever de gerenciar e interromper o acesso dos subordinados após o encerramento do vínculo \"em até 24 (vinte e quatro) horas, sob pena de responsabilidade\". Contando 24 horas a partir das 14:00 de segunda-feira, o prazo final é às 14:00 de terça-feira.",
+                page: 5,
+                article: "Art. 16, § 1º",
+                articleText: "Art. 16 - ... § 1º O usuário interno com perfil de gestor do sistema ou de seu substituto deverá gerenciar e interromper o acesso ao sistema eproc dos usuários a ele subordinados, após o encerramento de seu vínculo com a unidade, em até 24 (vinte e quatro) horas, sob pena de responsabilidade."
+            },
+            {
+                id: 24,
+                question: "Marcos, um usuário interno com perfil de gestor do sistema eproc, foi promovido e será substituído por sua colega, Lúcia. De acordo com a Resolução, qual é a obrigação de Marcos em relação a Lúcia no que tange à gerência do sistema?",
+                options: {
+                    A: "Ele deve apenas comunicar a substituição à Secretaria de Governança de Sistemas (SGS).",
+                    B: "Ele deve treinar Lúcia por 30 dias antes de deixar a função.",
+                    C: "Ele deve promover o credenciamento e a habilitação de Lúcia nas funcionalidades de gerência do sistema.",
+                    D: "Ele deve solicitar que Lúcia faça um curso de capacitação oferecido pelo Tribunal.",
+                    E: "Nenhuma, pois a habilitação de Lúcia é de responsabilidade exclusiva da SGS."
+                },
+                answer: "C",
+                justification: "O § 2º do Art. 16 é claro: \"O usuário interno com perfil de gestor do sistema que for substituído na função deverá promover o credenciamento e habilitação do seu substituto nas funcionalidades inerentes à gerência do sistema eproc\". Trata-se de um dever de transição da função de gestão.",
+                page: 6,
+                article: "Art. 16, § 2º",
+                articleText: "Art. 16 - ... § 2º O usuário interno com perfil de gestor do sistema que for substituído na função deverá promover o credenciamento e habilitação do seu substituto nas funcionalidades inerentes à gerência do sistema eproc."
+            },
+            {
+                id: 25,
+                question: "Durante uma reestruturação administrativa, um escrevente recebe temporariamente um perfil de acesso no eproc com funcionalidades normalmente atribuídas a um chefe de seção, para cobrir as férias de um colega. Após o período, o escrevente entra com um pedido administrativo pleiteando o pagamento de diferença salarial, alegando desvio de função com base no perfil que lhe foi atribuído no sistema. O pedido deve ser indeferido com base em que disposição da Resolução?",
+                options: {
+                    A: "Art. 15, parágrafo único, que diz que o acesso depende do perfil atribuído.",
+                    B: "Art. 16, § 3º, que afirma que a atribuição de perfil não equivale ao reconhecimento de cargo ou função.",
+                    C: "Art. 18, III, que veda a manipulação de registros processuais.",
+                    D: "Art. 16, § 1º, que trata da responsabilidade do gestor.",
+                    E: "Art. 17, que regula o credenciamento de usuários externos."
+                },
+                answer: "B",
+                justification: "O § 3º do Art. 16 foi criado exatamente para prevenir esse tipo de situação. Ele estabelece que \"A atribuição de perfil no sistema tem a exclusiva finalidade de permitir o acesso ao conjunto de funcionalidades a ele inerentes e não equivale ao reconhecimento de cargo ou função para qualquer outra finalidade de fato ou direito\".",
+                page: 6,
+                article: "Art. 16, § 3º",
+                articleText: "Art. 16 - ... § 3º A atribuição de perfil no sistema tem a exclusiva finalidade de permitir o acesso ao conjunto de funcionalidades a ele inerentes e não equivale ao reconhecimento de cargo ou função para qualquer outra finalidade de fato ou direito."
+            },
+            {
+                id: 26,
+                question: "Um perito judicial, credenciado como usuário externo no eproc, conclui seu trabalho em todos os processos nos quais atuava e solicita o cancelamento de seu acesso ao sistema. Qual das opções abaixo NÃO é uma forma válida de desabilitação do acesso de um usuário externo, conforme a Resolução?",
+                options: {
+                    A: "Por solicitação do próprio usuário.",
+                    B: "Por determinação de autoridade administrativa ou judicial competente.",
+                    C: "Pelo gerente responsável pelo seu credenciamento.",
+                    D: "Automaticamente pelo sistema após 90 dias de inatividade.",
+                    E: "Por determinação do juiz do último processo em que atuou."
+                },
+                answer: "D",
+                justification: "O parágrafo único do Art. 17 lista as três formas de desabilitação do acesso de usuário externo: \"por solicitação deste, pelo gerente responsável pelo seu credenciamento ou por determinação de autoridade administrativa ou judicial competente\". A desabilitação automática por inatividade não está prevista na norma.",
+                page: 6,
+                article: "Art. 17, Parágrafo único",
+                articleText: "Art. 17 - ... Parágrafo único. O acesso do usuário externo será desabilitado por solicitação deste, pelo gerente responsável pelo seu credenciamento ou por determinação de autoridade administrativa ou judicial competente."
+            },
+            {
+                id: 27,
+                question: "Um advogado, usuário externo do eproc, para otimizar o acompanhamento de seus milhares de processos, desenvolve um software (robô) que realiza milhares de consultas por minuto no sistema, causando lentidão e sobrecarga na infraestrutura do Tribunal. Qual diretriz geral de utilização do sistema o advogado está violando?",
+                options: {
+                    A: "Resguardar o sigilo de suas credenciais de acesso.",
+                    B: "Garantir que seus dispositivos atendam aos requisitos técnicos.",
+                    C: "Utilizar corretamente as funcionalidades do sistema, sem adulterar dados.",
+                    D: "Abster-se de práticas que causem sobrecarga ao sistema, incluindo o uso não autorizado de robôs de consulta.",
+                    E: "Comunicar imediatamente eventuais falhas ou vulnerabilidades identificadas."
+                },
+                answer: "D",
+                justification: "O Art. 18, inciso V, estabelece como diretriz que os usuários devem \"abster-se de práticas que causem sobrecarga ao sistema, incluindo o uso não autorizado, por usuários externos, de robôs de consulta\". A conduta do advogado se enquadra perfeitamente nesta vedação.",
+                page: 7,
+                article: "Art. 18, V",
+                articleText: "Art. 18 - ... V - abster-se de práticas que causem sobrecarga ao sistema, incluindo o uso não autorizado, por usuários externos, de robôs de consulta;"
+            },
+            {
+                id: 28,
+                question: "Um servidor do TJ-SP, ao utilizar o sistema eproc, descobre uma falha que permite visualizar documentos sigilosos de processos aos quais não deveria ter acesso. Preocupado, ele comenta sobre a falha com colegas em um grupo de mensagens, mas não a reporta aos canais oficiais. Qual diretriz geral de utilização do sistema ele descumpriu?",
+                options: {
+                    A: "Resguardar o sigilo de processos e documentos sigilosos.",
+                    B: "Utilizar corretamente as funcionalidades do sistema.",
+                    C: "Responsabilizar-se pelo uso adequado de registros audiovisuais.",
+                    D: "Abster-se de práticas que causem sobrecarga ao sistema.",
+                    E: "Comunicar imediatamente eventuais falhas ou vulnerabilidades identificadas."
+                },
+                answer: "E",
+                justification: "O inciso VI do Art. 18 impõe o dever de \"comunicar imediatamente eventuais falhas ou vulnerabilidades identificadas, contribuindo para a segurança e continuidade do sistema\". Ao não reportar a falha pelos canais adequados, o servidor descumpriu essa importante diretriz de segurança.",
+                page: 7,
+                article: "Art. 18, VI",
+                articleText: "Art. 18 - ... VI - comunicar imediatamente eventuais falhas ou vulnerabilidades identificadas, contribuindo para a segurança e continuidade do sistema."
+            },
+            {
+                id: 29,
+                question: "O descumprimento das diretrizes gerais de utilização do sistema eproc, como a divulgação indevida de conteúdo de registros audiovisuais de uma audiência, sujeita o usuário a sanções. De acordo com a Resolução, quais são as naturezas das sanções aplicáveis?",
+                options: {
+                    A: "Apenas administrativas e processuais.",
+                    B: "Apenas civis e criminais.",
+                    C: "Administrativas, civis, criminais e processuais, inclusive o bloqueio preventivo do usuário.",
+                    D: "Apenas o bloqueio temporário do acesso ao sistema.",
+                    E: "Apenas uma multa pecuniária a ser definida pela Presidência."
+                },
+                answer: "C",
+                justification: "O parágrafo único do Art. 18 estabelece que o descumprimento do artigo \"sujeita o usuário às sanções administrativas, civis, criminais e processuais aplicáveis, inclusive aquelas previstas no art. 37 e seguintes desta Resolução\" (que tratam do uso inadequado e do bloqueio do usuário).",
+                page: 7,
+                article: "Art. 18, Parágrafo único",
+                articleText: "Art. 18 - ... Parágrafo único. O descumprimento do disposto neste artigo sujeita o usuário às sanções administrativas, civis, criminais e processuais aplicáveis, inclusive aquelas previstas no art. 37 e seguintes desta Resolução."
+            },
+            {
+                id: 30,
+                question: "Qual das seguintes pessoas seria classificada como um usuário INTERNO do sistema eproc?",
+                options: {
+                    A: "Um Defensor Público atuando em um processo.",
+                    B: "Um perito contábil nomeado pelo juiz.",
+                    C: "Um advogado representando uma das partes.",
+                    D: "Um estagiário de direito regularmente contratado pelo TJ-SP.",
+                    E: "Um membro do Ministério Público oficiando como fiscal da lei."
+                },
+                answer: "D",
+                justification: "O Art. 15, inciso I, lista os usuários internos, incluindo \"magistrados, servidores, estagiários, servidores cedidos por outros órgãos, voluntários e outros auxiliares autorizados\". O estagiário do TJ-SP se enquadra diretamente nessa categoria. Todas as outras opções são classificadas como usuários externos.",
+                page: 5,
+                article: "Art. 15, I",
+                articleText: "Art. 15 - Os usuários do sistema eproc classificam-se em: I - usuários internos: magistrados, servidores, estagiários, servidores cedidos por outros órgãos, voluntários e outros auxiliares autorizados pela Presidência;"
+            },
+            // Seção 4: Acesso ao Sistema, Indisponibilidade e Prazos Processuais (Artigos 19º ao 23º)
+            {
+                id: 31,
+                question: "Um advogado acessa o sistema eproc de seu escritório para protocolar uma petição. Ele utiliza seu login e senha, fornecidos no momento de seu credenciamento no sistema, para enviar o documento. De acordo com a Lei nº 11.419/2006 e a Resolução nº 963/2025, como é classificada essa forma de identificação inequívoca do signatário?",
+                options: {
+                    A: "Assinatura digital baseada em certificado digital.",
+                    B: "Assinatura eletrônica, mediante cadastro de usuário no Poder Judiciário.",
+                    C: "Assinatura simples, sem validade jurídica para atos processuais.",
+                    D: "Assinatura qualificada, que depende de validação por token.",
+                    E: "Assinatura manual digitalizada, com fé pública."
+                },
+                answer: "B",
+                justification: "O parágrafo único do Art. 19 estabelece que os atos podem ser assinados por \"assinatura digital, baseada em certificado digital\" ou por \"assinatura eletrônica, com uso de login e senha fornecidos no credenciamento do usuário\". O uso de login e senha corresponde à assinatura eletrônica mediante cadastro.",
+                page: 7,
+                article: "Art. 19, Parágrafo único",
+                articleText: "Art. 19 - ... Parágrafo único. Para o disposto nesta Resolução, considera-se: I - assinatura digital: baseada em certificado digital emitido por Autoridade Certificadora credenciada; II - assinatura eletrônica: com uso de login e senha fornecidos no credenciamento do usuário."
+            },
+            {
+                id: 32,
+                question: "O acesso ao sistema eproc para consulta e movimentação processual deve ser disponibilizado de forma ininterrupta. No entanto, o sistema pode passar por manutenções programadas ou falhas. Como a Resolução define o termo \"indisponibilidade\"?",
+                options: {
+                    A: "Qualquer interrupção de acesso ao sistema, independentemente da causa.",
+                    B: "A interrupção de acesso decorrente de falha nos equipamentos ou na conexão do usuário.",
+                    C: "A interrupção de acesso decorrente de falha ou manutenção nos equipamentos e programas do TJ-SP, certificada pelo administrador do sistema.",
+                    D: "A lentidão do sistema que impeça o protocolo de petições em tempo hábil.",
+                    E: "A interrupção de acesso que seja superior a 60 minutos, exclusivamente."
+                },
+                answer: "C",
+                justification: "O parágrafo único do Art. 20 define precisamente a indisponibilidade como \"a interrupção de acesso ao sistema decorrente de falha ou manutenção nos equipamentos e programas do Tribunal de Justiça do Estado de São Paulo, certificada pelo administrador do sistema eproc\". Isso exclui problemas originados no lado do usuário.",
+                page: 8,
+                article: "Art. 20, Parágrafo único",
+                articleText: "Art. 20 - ... Parágrafo único. Para os fins desta Resolução, considera-se indisponibilidade a interrupção de acesso ao sistema decorrente de falha ou manutenção nos equipamentos e programas do Tribunal de Justiça do Estado de São Paulo, certificada pelo administrador do sistema eproc."
+            },
+            {
+                id: 33,
+                question: "Um advogado tem um prazo processual que se encerra no dia 10 de outubro. Nesse dia, o sistema eproc apresenta instabilidade. Ocorrem duas interrupções certificadas: a primeira das 10:00 às 11:30 (90 minutos) e a segunda das 14:00 às 14:50 (50 minutos). Qual será o efeito dessa indisponibilidade sobre o prazo do advogado?",
+                options: {
+                    A: "O prazo será prorrogado para o dia útil seguinte, pois a indisponibilidade total foi superior a 60 minutos.",
+                    B: "O prazo não será prorrogado, pois nenhuma das interrupções isoladamente ultrapassou 60 minutos no período relevante.",
+                    C: "O prazo não será prorrogado, pois a indisponibilidade ocorrida antes das 12:00 não produz efeito de prorrogação.",
+                    D: "O prazo será prorrogado, pois a indisponibilidade das 14:00 às 14:50 ocorreu no período crítico.",
+                    E: "O prazo será prorrogado por decisão judicial, mediante comprovação do prejuízo pelo advogado."
+                },
+                answer: "C",
+                justification: "O Art. 21, § 1º, estabelece que a indisponibilidade ocorrida entre 00:01 e 11:59 não produz o efeito de prorrogação de prazo. A interrupção da tarde (50 minutos) foi inferior ao mínimo de 60 minutos exigido pelo inciso I do Art. 21. Logo, o prazo não é prorrogado.",
+                page: 8,
+                article: "Art. 21, I e § 1º",
+                articleText: "Art. 21 - Os prazos que se vencerem no dia da ocorrência de indisponibilidade do sistema eproc serão prorrogados para o dia útil seguinte quando: I - a indisponibilidade for superior a 60 (sessenta) minutos, ininterruptos ou não, no período entre 12h00min e 23h00min; § 1º A indisponibilidade ocorrida entre 00h01min e 11h59min, bem como em feriados e finais de semana, por qualquer período, não produzirão o efeito do caput deste artigo."
+            },
+            {
+                id: 34,
+                question: "Considere que o prazo de um recurso se encerra em uma sexta-feira, dia 25 de outubro. Nesse dia, o sistema eproc funciona normalmente até as 22:00, mas sofre uma indisponibilidade certificada das 22:00 às 22:45. Após esse período, o sistema volta a funcionar, mas apresenta nova indisponibilidade das 23:10 às 23:30. O prazo do recurso será prorrogado?",
+                options: {
+                    A: "Não, pois o sistema esteve disponível na maior parte do dia.",
+                    B: "Sim, pois a soma das indisponibilidades no período entre 12:00 e 23:00 foi superior a 60 minutos.",
+                    C: "Não, pois a segunda indisponibilidade ocorreu após as 23:01.",
+                    D: "Sim, pois houve indisponibilidade por qualquer período entre 23:01 e 00:00.",
+                    E: "A prorrogação dependerá de despacho judicial."
+                },
+                answer: "D",
+                justification: "O Art. 21 estabelece duas hipóteses para a prorrogação. A primeira (inciso I) é a indisponibilidade superior a 60 minutos entre 12:00 e 23:00, o que não ocorreu. A segunda (inciso II) determina a prorrogação quando \"a indisponibilidade ocorrer por qualquer período entre 23h01min e 00h00min\". Como houve indisponibilidade das 23:10 às 23:30, este critério foi atendido.",
+                page: 8,
+                article: "Art. 21, II",
+                articleText: "Art. 21 - Os prazos que se vencerem no dia da ocorrência de indisponibilidade do sistema eproc serão prorrogados para o dia útil seguinte quando: ... II - a indisponibilidade ocorrer por qualquer período entre 23h01min e 00h00min."
+            },
+            {
+                id: 35,
+                question: "Um advogado tenta protocolar uma petição no último dia do prazo, mas não consegue devido a um problema em seu provedor de internet. Ele alega que, por essa razão, seu prazo deveria ser prorrogado. A regra de prorrogação de prazo por indisponibilidade do sistema se aplica a essa situação?",
+                options: {
+                    A: "Sim, pois o acesso ao sistema foi interrompido.",
+                    B: "Não, a regra não se aplica se a falha decorrer de equipamentos, programas ou conexões do usuário, ressalvada decisão judicial em contrário.",
+                    C: "Sim, desde que o advogado comprove a falha por meio de um laudo técnico de seu provedor.",
+                    D: "Não, a regra só se aplica a falhas nos servidores do Tribunal de Justiça.",
+                    E: "Sim, mas o prazo será restituído pela metade."
+                },
+                answer: "B",
+                justification: "O § 3º do Art. 21 é explícito ao criar uma exceção à regra de prorrogação: \"Não se aplica a regra prevista no caput deste artigo se a impossibilidade de acesso ao sistema decorrer de falha nos equipamentos ou programas dos usuários ou em suas conexões à rede mundial de computadores, ressalvada decisão judicial em contrário\".",
+                page: 8,
+                article: "Art. 21, § 3º",
+                articleText: "Art. 21 - ... § 3º Não se aplica a regra prevista no caput deste artigo se a impossibilidade de acesso ao sistema decorrer de falha nos equipamentos ou programas dos usuários ou em suas conexões à rede mundial de computadores, ressalvada decisão judicial em contrário."
+            },
+            {
+                id: 36,
+                question: "O Ministério Público do Estado de São Paulo desenvolveu um sistema próprio de gestão de processos e deseja integrá-lo ao eproc do TJ-SP para automatizar o envio e recebimento de manifestações. De acordo com a Resolução, qual é o padrão técnico preferencial que deve ser utilizado para essa integração?",
+                options: {
+                    A: "Por meio de um portal web que exija digitação manual dos dados.",
+                    B: "Por meio do MNI (Modelo Nacional de Interoperabilidade) ou outro padrão técnico adotado.",
+                    C: "Através do envio de peças processuais por e-mail institucional.",
+                    D: "A integração com sistemas de outros órgãos é vedada pela Resolução.",
+                    E: "Através de um convênio que permita o acesso direto dos servidores do TJ-SP ao sistema do MP."
+                },
+                answer: "B",
+                justification: "O Art. 22 dispõe que órgãos e instituições públicas podem solicitar a integração de seus sistemas com o eproc, e menciona especificamente que isso deve ocorrer \"por meio do MNI (Modelo Nacional de Interoperabilidade) ou outro padrão técnico que venha a ser adotado\".",
+                page: 8,
+                article: "Art. 22",
+                articleText: "Art. 22 - Os órgãos e as instituições públicas poderão solicitar, mediante aprovação do CGe, a integração de seus sistemas com o eproc, por meio do MNI (Modelo Nacional de Interoperabilidade) ou outro padrão técnico que venha a ser adotado."
+            },
+            {
+                id: 37,
+                question: "Uma autarquia estadual propõe ao TJ-SP a criação de um portal online onde os servidores do judiciário deveriam entrar para digitar manualmente os dados de ofícios e mandados, a fim de cumprir as determinações judiciais. Qual é a posição da Resolução nº 963/2025 sobre esse tipo de solução?",
+                options: {
+                    A: "É a forma preferencial de comunicação, pois garante a segurança dos dados.",
+                    B: "É permitida, desde que o portal seja desenvolvido pela própria autarquia.",
+                    C: "É vedada, salvo nos casos de absoluta impossibilidade técnica de integração, determinação do CNJ ou imposição legal.",
+                    D: "É incentivada, pois reduz a necessidade de desenvolvimento de integrações complexas.",
+                    E: "É permitida sem restrições, ficando a critério de cada órgão."
+                },
+                answer: "C",
+                justification: "O § 2º do Art. 23 veda expressamente \"a disponibilização de portais que demandem das unidades a digitação de dados ou outra atividade manual similar\". A norma estabelece uma forte preferência pela integração direta de sistemas para evitar trabalho manual repetitivo.",
+                page: 9,
+                article: "Art. 23, § 2º",
+                articleText: "Art. 23 - ... § 2º Ressalvados os casos de absoluta impossibilidade técnica, determinação do Conselho Nacional de Justiça ou imposição legal, é vedada a disponibilização de portais que demandem das unidades a digitação de dados ou outra atividade manual similar, para cumprimento de determinações judiciais."
+            },
+            {
+                id: 38,
+                question: "Mesmo nos casos excepcionais em que o uso de um portal com digitação manual é admitido para a comunicação entre o TJ-SP e outro órgão, a Resolução impõe uma condição para sua continuidade. Que condição é essa?",
+                options: {
+                    A: "O portal deve ser homologado pelo Comitê Gestor do eproc (CGe).",
+                    B: "Sua manutenção será anualmente revisada para, se houver viabilidade técnica, ser substituído por integração direta.",
+                    C: "O órgão externo deve pagar uma taxa anual ao Tribunal de Justiça pelo uso do tempo dos servidores.",
+                    D: "O acesso ao portal deve ser feito exclusivamente por servidores com perfil de gestor.",
+                    E: "O portal deve ser descontinuado impreterivelmente após 2 anos de uso."
+                },
+                answer: "B",
+                justification: "O § 3º do Art. 23 estabelece que, mesmo quando o uso de portais é permitido, \"sua manutenção será anualmente revisada para, se houver viabilidade técnica, providenciar sua substituição por integração direta ao sistema judicial\".",
+                page: 9,
+                article: "Art. 23, § 3º",
+                articleText: "Art. 23 - ... § 3º Nos casos previstos no parágrafo anterior, sua manutenção será anualmente revisada para, se houver viabilidade técnica, providenciar sua substituição por integração direta ao sistema judicial."
+            },
+            {
+                id: 39,
+                question: "Para viabilizar a integração do eproc com sistemas de terceiros, como os da Receita Federal ou do Banco Central, é necessária a formalização de um acordo. A quem a Resolução atribui a competência para celebrar convênios, termos de cooperação ou instrumentos similares para esse fim?",
+                options: {
+                    A: "Ao Comitê Gestor do eproc (CGe).",
+                    B: "Ao Núcleo de Gestão Técnica (NGT).",
+                    C: "À Corregedoria Geral da Justiça.",
+                    D: "À Presidência do Tribunal de Justiça.",
+                    E: "Ao Conselho Superior da Magistratura."
+                },
+                answer: "D",
+                justification: "O § 4º do Art. 23 é claro ao dispor que \"Cabe à Presidência a celebração de convênio, termo de cooperação ou outro instrumento similar, para o acesso, envio e obtenção de informações em sistemas de terceiros\".",
+                page: 9,
+                article: "Art. 23, § 4º",
+                articleText: "Art. 23 - ... § 4º Cabe à Presidência a celebração de convênio, termo de cooperação ou outro instrumento similar, para o acesso, envio e obtenção de informações em sistemas de terceiros."
+            },
+            {
+                id: 40,
+                question: "No sábado, dia 12 de outubro, feriado nacional, o sistema eproc fica indisponível por 5 horas consecutivas. Um advogado, cujo prazo se encerraria na segunda-feira seguinte, dia 14, alega que a indisponibilidade no feriado deveria prorrogar seu prazo para a terça-feira, dia 15. A alegação do advogado procede?",
+                options: {
+                    A: "Sim, pois a indisponibilidade foi superior a 60 minutos.",
+                    B: "Sim, pois a indisponibilidade em feriados prorroga o próximo prazo a vencer.",
+                    C: "Não, pois a indisponibilidade ocorrida em feriados e finais de semana, por qualquer período, não produz o efeito de prorrogação de prazo.",
+                    D: "Não, pois a indisponibilidade só gera prorrogação se ocorrer no último dia do prazo.",
+                    E: "Sim, mas apenas se a indisponibilidade for certificada pelo administrador do sistema."
+                },
+                answer: "C",
+                justification: "O § 1º do Art. 21 estabelece que \"a indisponibilidade ocorrida em feriados e finais de semana, por qualquer período, não produzirão o efeito do caput deste artigo\" (ou seja, não prorrogam prazos).",
+                page: 8,
+                article: "Art. 21, § 1º",
+                articleText: "Art. 21 - ... § 1º A indisponibilidade ocorrida entre 00h01min e 11h59min, bem como em feriados e finais de semana, por qualquer período, não produzirão o efeito do caput deste artigo."
+            },
+            // Seção 5: A Prática de Atos Processuais no eproc (Artigos 24º ao 29º)
+            {
+                id: 41,
+                question: "Um advogado está preparando uma petição inicial para ser distribuída no eproc. Ao preencher o formulário eletrônico, ele deixa de informar o número do CNPJ da empresa ré, embora essa informação estivesse disponível em um contrato anexo. Além disso, ele anexa os documentos em formato de imagem de baixa qualidade, tornando a leitura difícil. Qual a consequência mais provável para essa petição?",
+                options: {
+                    A: "A petição será distribuída normalmente, e o juiz intimará o advogado para corrigir os problemas.",
+                    B: "O sistema automaticamente corrigirá o CNPJ com base nos dados da Receita Federal.",
+                    C: "A petição poderá ser rejeitada, pois é dever do peticionante preencher os campos corretamente e carregar os documentos em formato legível.",
+                    D: "O advogado será multado, mas a petição será processada.",
+                    E: "O cartório judicial ficará responsável por corrigir os dados e a qualidade dos documentos."
+                },
+                answer: "C",
+                justification: "O Art. 24 impõe uma série de deveres ao peticionante, como \"preencher corretamente os campos obrigatórios\" (inciso I), \"qualificar corretamente todas as partes... especialmente CPF ou CNPJ\" (inciso II), e \"carregar, sob pena de rejeição, as peças... em formato legível\" (inciso IV, alínea 'b'). O descumprimento pode levar à rejeição.",
+                page: 9,
+                article: "Art. 24, I, II e IV, 'b'",
+                articleText: "Art. 24 - A correta formação do processo eletrônico é de responsabilidade do peticionante, que deverá: I - preencher corretamente os campos obrigatórios; II - qualificar corretamente todas as partes, especialmente com o número no CPF ou CNPJ; IV - ... b) carregar, sob pena de rejeição, as peças essenciais da respectiva classe e os documentos complementares em formato legível..."
+            },
+            {
+                id: 42,
+                question: "Ao protocolar uma petição inicial, o peticionante deve nomear os arquivos PDF que anexa. A Resolução nº 963/2025 estabelece uma regra para essa nomeação. Qual é ela?",
+                options: {
+                    A: "Os arquivos devem ser nomeados com números sequenciais (01, 02, 03...).",
+                    B: "Os arquivos devem ser nomeados de acordo com a listagem disponibilizada pelo sistema.",
+                    C: "O peticionante tem liberdade para nomear os arquivos como preferir.",
+                    D: "Os arquivos devem ser nomeados com a data do protocolo e o nome da parte.",
+                    E: "Os arquivos devem ser nomeados com o mesmo título da petição."
+                },
+                answer: "B",
+                justification: "O Art. 24, inciso IV, alínea 'd', determina que os documentos complementares devem ser carregados \"nomeados de acordo com a listagem disponibilizada\". Isso visa padronizar a organização dos processos.",
+                page: 9,
+                article: "Art. 24, IV, 'd'",
+                articleText: "Art. 24 - ... IV - ... d) carregar os documentos complementares nomeados de acordo com a listagem disponibilizada."
+            },
+            {
+                id: 43,
+                question: "Uma petição de acordo precisa ser assinada por três advogados diferentes, representando partes distintas. O advogado que está protocolando a petição no eproc assina eletronicamente o ato. Como ele deve proceder para comprovar a anuência dos demais advogados?",
+                options: {
+                    A: "Cada advogado deve acessar o sistema e apor sua assinatura eletrônica no mesmo ato.",
+                    B: "Ele deve anexar, junto à sua assinatura, o arquivo com o texto do acordo e um termo assinado pelos outros advogados, esclarecendo o fato.",
+                    C: "Ele deve declarar, sob as penas da lei, que os outros advogados concordam com o termo.",
+                    D: "Ele deve coletar as assinaturas físicas em papel, digitalizar o documento e anexá-lo.",
+                    E: "Os outros advogados devem enviar um e-mail ao cartório confirmando a anuência."
+                },
+                answer: "B",
+                justification: "O § 1º do Art. 24 prevê exatamente essa situação: \"Nos casos em que a petição ou quaisquer outros documentos devam ser firmados por mais de um signatário, o interessado anexará, junto à sua assinatura eletrônica, o arquivo com o texto do documento e um termo assinado por todos os que necessitam intervir, esclarecendo o fato\".",
+                page: 9,
+                article: "Art. 24, § 1º",
+                articleText: "Art. 24 - ... § 1º Nos casos em que a petição ou quaisquer outros documentos devam ser firmados por mais de um signatário, o interessado anexará, junto à sua assinatura eletrônica, o arquivo com o texto do documento e um termo assinado por todos os que necessitam intervir, esclarecendo o fato."
+            },
+            {
+                id: 44,
+                question: "Um juiz de primeira instância determina a redistribuição de um processo para outra vara da mesma comarca, por reconhecer sua prevenção. Como esse procedimento de redistribuição deve ser realizado no sistema eproc?",
+                options: {
+                    A: "O cartório deve enviar os autos fisicamente para o distribuidor judicial.",
+                    B: "A redistribuição será feita diretamente no sistema pelo juízo que a determinar.",
+                    C: "O cartório deve comunicar a Secretaria de Tecnologia da Informação para que ela efetue a redistribuição.",
+                    D: "O processo deve ser baixado e um novo processo deve ser distribuído na vara competente.",
+                    E: "A redistribuição é feita automaticamente pelo sistema, sem intervenção do juízo."
+                },
+                answer: "B",
+                justification: "O § 2º do Art. 25 simplifica o procedimento de redistribuição em primeiro grau, estabelecendo que, \"se necessário, a redistribuição em 1º grau será feita diretamente no sistema pelo juízo que a determinar\".",
+                page: 10,
+                article: "Art. 25, § 2º",
+                articleText: "Art. 25 - ... § 2º Se necessário, a redistribuição em 1º grau será feita diretamente no sistema pelo juízo que a determinar."
+            },
+            {
+                id: 45,
+                question: "Um advogado precisa protocolar um recurso cujo prazo se encerra no dia 30 de outubro. Ele inicia o envio do arquivo da petição e dos documentos às 23:58 do dia 30. Devido ao tamanho dos arquivos e à velocidade de sua conexão, a transmissão é concluída integralmente apenas às 00:02 do dia 31 de outubro. O recurso será considerado tempestivo?",
+                options: {
+                    A: "Sim, pois o envio foi iniciado dentro do prazo.",
+                    B: "Não, pois o ato só é considerado realizado no dia e hora do seu envio, e será considerado tempestivo aquele transmitido integralmente até as 24 horas do último dia.",
+                    C: "Sim, pois o sistema considera o horário oficial de Brasília, que pode ter fuso diferente.",
+                    D: "Depende de decisão do juiz, que pode relevar o atraso de 2 minutos.",
+                    E: "Não, pois o horário limite para protocolo é 23:59, e não 24:00."
+                },
+                answer: "B",
+                justification: "O Art. 26, caput, diz que o ato se considera realizado no dia e hora do seu envio. O § 1º complementa, afirmando que será tempestivo \"aquele transmitido integralmente até as 24 (vinte e quatro) horas do seu último dia\". Como a transmissão só foi concluída após a meia-noite, o ato é intempestivo.",
+                page: 10,
+                article: "Art. 26, caput e § 1º",
+                articleText: "Art. 26 - Os atos processuais praticados por meio eletrônico consideram-se realizados no dia e na hora do seu envio ao sistema eproc. § 1º Será considerado tempestivo o ato transmitido integralmente até as 24 (vinte e quatro) horas do seu último dia."
+            },
+            {
+                id: 46,
+                question: "Ao analisar a tempestividade de um recurso protocolado no eproc, qual dos seguintes horários NÃO será considerado para essa finalidade?",
+                options: {
+                    A: "O horário do envio integral do ato ao sistema eproc.",
+                    B: "O horário registrado no recibo de protocolo eletrônico gerado pelo eproc.",
+                    C: "O horário inicial de acesso do usuário ao sistema eproc no dia do protocolo.",
+                    D: "O horário oficial de Brasília - DF, que é a referência do sistema.",
+                    E: "O horário em que o ato foi efetivamente juntado aos autos eletrônicos."
+                },
+                answer: "C",
+                justification: "O § 3º do Art. 26 exclui expressamente certos horários para a contagem de tempestividade: \"Não serão considerados para efeito de tempestividade o horário inicial da conexão do usuário à rede mundial de computadores, o horário inicial do acesso do usuário ao eproc ou os horários registrados pelos equipamentos do remetente\".",
+                page: 10,
+                article: "Art. 26, § 3º",
+                articleText: "Art. 26 - ... § 3º Não serão considerados para efeito de tempestividade o horário inicial da conexão do usuário à rede mundial de computadores, o horário inicial do acesso do usuário ao eproc ou os horários registrados pelos equipamentos do remetente."
+            },
+            {
+                id: 47,
+                question: "Um servidor de cartório, por engano, registra no eproc um evento de \"trânsito em julgado\" em um processo no qual ainda cabia recurso. Ao perceber o erro, o chefe do cartório precisa corrigir a informação. Como essa correção deve ser registrada no sistema?",
+                options: {
+                    A: "O evento incorreto deve ser simplesmente excluído do sistema, sem deixar rastros.",
+                    B: "A anulação ou retificação do evento deve ser registrada no histórico do processo.",
+                    C: "Um novo processo deve ser iniciado para corrigir o erro do processo anterior.",
+                    D: "Apenas o juiz pode determinar a correção, que será feita pela Secretaria de Tecnologia da Informação.",
+                    E: "O servidor deve registrar um evento de \"tornar sem efeito\", que anula todos os eventos anteriores."
+                },
+                answer: "B",
+                justification: "O § 2º do Art. 27 trata da rastreabilidade das ações dos usuários internos, determinando que \"As anulações e retificações de eventos realizados por usuários internos deverão ser registradas no histórico do processo\". Isso garante a transparência e a auditabilidade.",
+                page: 10,
+                article: "Art. 27, § 2º",
+                articleText: "Art. 27 - ... § 2º As anulações e retificações de eventos realizados por usuários internos deverão ser registradas no histórico do processo."
+            },
+            {
+                id: 48,
+                question: "Um advogado anexa por engano, em um processo de divórcio, um laudo médico sigiloso pertencente a outro cliente. A parte contrária percebe o erro e solicita que o documento seja retirado dos autos. Como esse procedimento de retirada deve ocorrer?",
+                options: {
+                    A: "O advogado pode simplesmente excluir o arquivo do sistema.",
+                    B: "O documento poderá ser desentranhado por determinação judicial.",
+                    C: "O cartório pode desentranhar o documento de ofício.",
+                    D: "O documento permanecerá nos autos, mas com nível de sigilo máximo.",
+                    E: "A parte que juntou o documento será multada por litigância de má-fé."
+                },
+                answer: "B",
+                justification: "O § 3º do Art. 27 estabelece o procedimento para essa situação: \"Os documentos não pertinentes ao processo ou a ele indevidamente anexados poderão ser desentranhados por determinação judicial\". A remoção de uma peça dos autos eletrônicos exige uma ordem do juiz.",
+                page: 10,
+                article: "Art. 27, § 3º",
+                articleText: "Art. 27 - ... § 3º Os documentos não pertinentes ao processo ou a ele indevidamente anexados poderão ser desentranhados por determinação judicial."
+            },
+            {
+                id: 49,
+                question: "Um advogado precisa de um documento que comprove a data em que a sentença de seu processo foi publicada no Diário de Justiça Eletrônico. No sistema eproc, o evento \"Disponibilizado no Diário da Justiça Eletrônico\" foi gerado automaticamente. O advogado, mesmo assim, peticiona solicitando que o cartório emita uma certidão manual confirmando a data da publicação. O cartório é obrigado a emitir essa certidão?",
+                options: {
+                    A: "Sim, é dever do cartório emitir todas as certidões solicitadas pelas partes.",
+                    B: "Não, pois os eventos automáticos do sistema, como o de disponibilização em diário eletrônico, não serão objeto de certificação manual pelas unidades judiciais.",
+                    C: "Sim, mas apenas se o advogado recolher a taxa correspondente à emissão da certidão.",
+                    D: "Não, o advogado deve obter essa informação diretamente no site do Diário de Justiça Eletrônico.",
+                    E: "Apenas se houver uma interrupção na funcionalidade de geração automática do evento."
+                },
+                answer: "B",
+                justification: "O § 1º do Art. 28 estabelece o princípio da certificação automática, dispensando o trabalho manual. Ele afirma que eventos como \"disponibilização em diário eletrônico\" [...] \"não serão objeto de certificação manual pelas unidades judiciais\".",
+                page: 10,
+                article: "Art. 28, § 1º",
+                articleText: "Art. 28 - ... § 1º Os eventos de disponibilização em diário eletrônico, publicação, registro de sentença, trânsito em julgado e baixa do processo, entre outros, gerados automaticamente pelo sistema, não serão objeto de certificação manual pelas unidades judiciais, salvo eventual interrupção na funcionalidade de geração automática."
+            },
+            {
+                id: 50,
+                question: "O sistema eproc gera automaticamente um evento de \"Abertura de Conclusão\" quando o processo é enviado ao gabinete do juiz. O escrevente-chefe, seguindo uma prática antiga, envia um e-mail para o assessor do juiz comunicando que o processo está concluso. Essa prática é necessária segundo a Resolução nº 963/2025?",
+                options: {
+                    A: "Sim, o e-mail serve como uma confirmação adicional.",
+                    B: "É dispensado o envio por meio de mensagens eletrônicas de eventos realizados pelo sistema.",
+                    C: "É obrigatório, pois o e-mail é o meio de comunicação oficial entre o cartório e o gabinete.",
+                    D: "É opcional, ficando a critério de cada unidade judicial.",
+                    E: "É necessário apenas para processos urgentes ou com pedido de liminar."
+                },
+                answer: "B",
+                justification: "O § 2º do Art. 28 visa eliminar redundâncias e simplificar a comunicação, afirmando que \"É dispensado o envio por meio de mensagens eletrônicas de eventos realizados pelo sistema\". O próprio registro do evento no eproc é a comunicação oficial e suficiente.",
+                page: 10,
+                article: "Art. 28, § 2º",
+                articleText: "Art. 28 - ... § 2º É dispensado o envio por meio de mensagens eletrônicas de eventos realizados pelo sistema."
+            },
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const quizContainer = document.getElementById('quiz-container');
+
+            quizData.forEach(q => {
+                const questionElement = document.createElement('div');
+                questionElement.className = 'bg-white p-6 rounded-lg shadow-md mb-6';
+                
+                let optionsHTML = '';
+                for (const key in q.options) {
+                    optionsHTML += `
+                        <label class="block p-3 my-2 rounded-md border border-gray-200 hover:bg-gray-50 cursor-pointer transition-colors duration-200">
+                            <input type="radio" name="question-${q.id}" value="${key}" class="mr-3 align-middle">
+                            <span class="text-gray-700">${key}) ${q.options[key]}</span>
+                        </label>
+                    `;
+                }
+
+                questionElement.innerHTML = `
+                    <p class="text-lg font-semibold text-gray-900 mb-4">${q.id}. ${q.question}</p>
+                    <div class="options-container">${optionsHTML}</div>
+                    <button class="check-answer-btn mt-4 bg-blue-600 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors duration-300" data-question-id="${q.id}">
+                        Verificar Resposta
+                    </button>
+                    <div id="justification-${q.id}" class="justification mt-4 border-t pt-4">
+                        <div class="bg-blue-50 p-4 rounded-md">
+                            <p class="font-bold text-blue-800">Resposta Correta: ${q.answer}</p>
+                            <p class="mt-2 text-sm text-gray-700"><strong class="font-semibold">Justificativa:</strong> ${q.justification}</p>
+                            <div class="mt-3 text-xs text-gray-600 bg-white p-3 rounded border border-gray-200">
+                               <p><strong class="font-semibold">Página no Documento:</strong> ${q.page}</p>
+                               <p><strong class="font-semibold">Artigo de Fundamentação:</strong> ${q.article}</p>
+                               <p class="mt-2"><strong class="font-semibold">Transcrição/Explicação do Artigo:</strong> <em class="text-gray-800">"${q.articleText}"</em></p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                quizContainer.appendChild(questionElement);
+            });
+
+            document.querySelectorAll('.check-answer-btn').forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const questionId = event.target.dataset.questionId;
+                    const questionData = quizData.find(q => q.id == questionId);
+                    const questionElement = event.target.closest('.bg-white');
+                    const selectedOption = questionElement.querySelector(`input[name="question-${questionId}"]:checked`);
+                    
+                    if (!selectedOption) {
+                        alert('Por favor, selecione uma alternativa.');
+                        return;
+                    }
+
+                    const options = questionElement.querySelectorAll('.options-container label');
+                    options.forEach(label => {
+                        const input = label.querySelector('input');
+                        input.disabled = true; // Desabilita todas as opções
+                        
+                        if (input.value === questionData.answer) {
+                            label.classList.add('bg-green-200', 'border-green-400'); // Marca a correta
+                        }
+                        if (input.checked && input.value !== questionData.answer) {
+                            label.classList.add('bg-red-200', 'border-red-400'); // Marca a incorreta selecionada
+                        }
+                    });
+
+                    const justificationEl = document.getElementById(`justification-${questionId}`);
+                    justificationEl.style.maxHeight = justificationEl.scrollHeight + "px";
+                    
+                    event.target.disabled = true;
+                    event.target.classList.add('bg-gray-400', 'cursor-not-allowed');
+                    event.target.classList.remove('hover:bg-blue-700');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
